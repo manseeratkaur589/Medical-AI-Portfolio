@@ -2,7 +2,8 @@
 ---------------------------------------------------------------------------------------------------------------------------------
 # Medical-Image Classification Using Transfer Learning
 
-This project uses a pretrained ResNet18 model to classify medical images from the DermaMNIST dataset.
+This project uses transfer learning with a pretrained ResNet18 model for medical images classification. The model was evaluated using 
+accuracy precision, recall ,f1-score & a confusion matrix .
 
 ## Main components
 
