@@ -1,5 +1,5 @@
 # Medical-AI-Portfolio
-
+---------------------------------------------------------------------------------------------------------------------------------
 # Medical-Image Classification Using Transfer Learning
 
 This project uses a pretrained ResNet18 model to classify medical images from the DermaMNIST dataset.
